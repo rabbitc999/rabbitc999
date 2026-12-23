@@ -1,9 +1,9 @@
 <p align="center">
-  <strong>小兔糖糖_OvO</strong> · <a href="./README_EN.md">English</a>
+  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖_OvO rabbitc999 的主页横幅，写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西">
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖_OvO rabbitc999 的主页横幅，写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西">
+  <strong>小兔糖糖_OvO</strong> · <a href="./README_EN.md">English</a>
 </p>
 
 <p align="center">
@@ -19,12 +19,6 @@
 <h2 align="center">🚀 精选开源项目</h2>
 
 <table align="center" width="100%">
-  <thead>
-    <tr>
-      <th width="50%" align="center"><img src="./assets/readme/column-spacer.png" width="180" height="1" alt="Decorative layout spacer" aria-hidden="true"></th>
-      <th width="50%" align="center"><img src="./assets/readme/column-spacer.png" width="180" height="1" alt="Decorative layout spacer" aria-hidden="true"></th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
       <td width="50%" valign="top">

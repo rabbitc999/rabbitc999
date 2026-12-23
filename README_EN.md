@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="./README.md">简体中文</a> · <strong>English</strong>
+  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖_OvO rabbitc999 profile banner about compilers, languages and embedded systems">
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖_OvO rabbitc999 profile banner about compilers, languages and embedded systems">
+  <a href="./README.md">简体中文</a> · <strong>English</strong>
 </p>
 
 <p align="center">
@@ -19,12 +19,6 @@
 <h2 align="center">🚀 Featured Open-Source Projects</h2>
 
 <table align="center" width="100%">
-  <thead>
-    <tr>
-      <th width="50%" align="center"><img src="./assets/readme/column-spacer.png" width="180" height="1" alt="Decorative layout spacer" aria-hidden="true"></th>
-      <th width="50%" align="center"><img src="./assets/readme/column-spacer.png" width="180" height="1" alt="Decorative layout spacer" aria-hidden="true"></th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
       <td width="50%" valign="top">
