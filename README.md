@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>小兔糖糖_OvO</strong> · <a href="./README_EN.md">English</a>
+  <strong>简体中文</strong> · <a href="./README_EN.md">English</a>
 </p>
 
 <p align="center">
