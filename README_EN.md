@@ -59,7 +59,7 @@
       <td width="50%" valign="top">
         <strong>06 · <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT">SMART_ROS_ROBOT</a></strong><br>
         A ROS robot framework built on STM32F407 and RDK X5, where the MCU handles real-time control and the onboard computer handles perception and planning.<br>
-        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/SMART_ROS_ROBOT?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="SMART_ROS_ROBOT GitHub stars"></a>
+        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/SMART_ROS_ROBOT?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="SMART_ROS_ROBOT GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
@@ -83,7 +83,7 @@
       <td width="50%" valign="top">
         <strong>10 · <a href="https://github.com/rabbitc999/iPage-IMS">iPage-IMS</a></strong><br>
         A low-code, AI-editable system where one annotated model class yields DDL, CRUD, permissions, auditing and front-end pages, plus a built-in AI assistant.<br>
-        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/iPage-IMS/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/iPage-IMS?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="iPage-IMS GitHub stars"></a>
+        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/iPage-IMS/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/iPage-IMS?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="iPage-IMS GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
   </tbody>

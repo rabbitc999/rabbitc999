@@ -59,7 +59,7 @@
       <td width="50%" valign="top">
         <strong>06 · <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT">SMART_ROS_ROBOT</a></strong><br>
         基于 STM32F407 与 RDK X5 的 ROS 机器人框架，下位机负责实时控制，上位机负责感知与规划。<br>
-        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/SMART_ROS_ROBOT?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="SMART_ROS_ROBOT GitHub stars"></a>
+        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/SMART_ROS_ROBOT?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="SMART_ROS_ROBOT GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
@@ -83,7 +83,7 @@
       <td width="50%" valign="top">
         <strong>10 · <a href="https://github.com/rabbitc999/iPage-IMS">iPage-IMS</a></strong><br>
         低代码AI修改，可以写一个带有注解的模型类，自动得到建表、CRUD、权限、审计与前端页面，并支持内置 AI 助手。<br>
-        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/iPage-IMS/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/iPage-IMS?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="iPage-IMS GitHub stars"></a>
+        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/iPage-IMS/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/iPage-IMS?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="iPage-IMS GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
   </tbody>
