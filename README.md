@@ -1,9 +1,9 @@
 <p align="center">
-  <strong>小兔糖糖</strong> · <a href="./README_EN.md">English</a>
+  <strong>小兔糖糖_OvO</strong> · <a href="./README_EN.md">English</a>
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖 rabbitc999 的主页横幅，写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西">
+  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖_OvO rabbitc999 的主页横幅，写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西">
 </p>
 
 <p align="center">

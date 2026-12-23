@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖 rabbitc999 profile banner about compilers, languages and embedded systems">
+  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖_OvO rabbitc999 profile banner about compilers, languages and embedded systems">
 </p>
 
 <p align="center">

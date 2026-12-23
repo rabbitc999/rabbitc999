@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="1200" height="280" viewBox="0 0 1200 280"
      role="img" aria-labelledby="title desc">
-  <title id="title">小兔糖糖 rabbitc999</title>
-  <desc id="desc">小兔糖糖的个人主页首屏：写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西。</desc>
+  <title id="title">小兔糖糖_OvO rabbitc999</title>
+  <desc id="desc">小兔糖糖_OvO 的个人主页首屏：写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西。</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -52,8 +52,8 @@
 
     <text x="0" y="93"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
-          font-size="58" font-weight="800" fill="#F5FAFF">小兔糖糖</text>
-    <text x="272" y="89"
+          font-size="58" font-weight="800" fill="#F5FAFF">小兔糖糖_OvO</text>
+    <text x="420" y="89"
           font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
           font-size="36" font-weight="750" letter-spacing="1" fill="url(#cyan)">rabbitc999</text>
 
