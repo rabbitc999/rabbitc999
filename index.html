@@ -491,7 +491,7 @@
       </div>
 
       <!-- ============ INTRO ============ -->
-      <p class="intro" data-zh="个人兴趣开发者，自称「不太会编程的屑」。喜欢从零手搓编译器、解释器和各种小工具，也折腾 STM32 与 Android，把奇思妙想做成能跑起来的东西。" data-en="A hobbyist developer who jokingly calls themselves a noob at coding. I build compilers, interpreters and tiny tools from scratch, tinker with STM32 and Android, and turn random ideas into things that actually run.">个人兴趣开发者，自称「不太会编程的屑」。喜欢从零手搓编译器、解释器和各种小工具，也折腾 STM32 与 Android，把奇思妙想做成能跑起来的东西。</p>
+      <p class="intro" data-zh="个人兴趣开发者，喜欢从零手搓编译器、解释器和小工具，也折腾嵌入式与 Android，把奇思妙想做成能跑起来的东西。" data-en="A hobbyist developer who loves building compilers, interpreters and tiny tools from scratch, tinkering with embedded systems and Android, and turning random ideas into things that actually run.">个人兴趣开发者，喜欢从零手搓编译器、解释器和小工具，也折腾嵌入式与 Android，把奇思妙想做成能跑起来的东西。</p>
 
       <!-- ============ PROJECTS ============ -->
       <div class="section-head">
@@ -502,9 +502,9 @@
         <tbody>
           <tr>
             <td>
-              <div class="p-title"><span class="idx">01</span><span class="dot">·</span><a href="https://github.com/rabbitc999/Lepus">Lepus</a></div>
-              <p class="p-desc" data-zh="自创静态类型编译型语言：无 GC、无指针、无地址算术，资源离开作用域确定性释放。" data-en="A self-made statically typed language compiled to native code — no GC, no pointers, deterministic resource release.">自创静态类型编译型语言：无 GC、无指针、无地址算术，资源离开作用域确定性释放。</p>
-              <div class="badges"><span class="badge lang l-cpp"><span class="dot"></span>C++</span><span class="badge cat" data-zh="编译器" data-en="Compiler">编译器</span><span class="badge lic">MIT</span></div>
+              <div class="p-title"><span class="idx">01</span><span class="dot">·</span><a href="https://github.com/rabbitc999/AiCompanion">AiCompanion</a></div>
+              <p class="p-desc" data-zh="本地优先的 Android AI 伴侣，可以自己捏角色、拉强度滑块，接任意 OpenAI 兼容接口聊天。" data-en="A local-first Android AI companion where you craft your own character, tune trait sliders and chat via any OpenAI-compatible API.">本地优先的 Android AI 伴侣，可以自己捏角色、拉强度滑块，接任意 OpenAI 兼容接口聊天。</p>
+              <div class="badges"><span class="badge lang l-kotlin"><span class="dot"></span>Kotlin</span><span class="badge cat" data-zh="Android" data-en="Android">Android</span><span class="badge lic">MIT</span></div>
             </td>
             <td>
               <div class="p-title"><span class="idx">02</span><span class="dot">·</span><a href="https://github.com/rabbitc999/HareParse">HareParse</a></div>
@@ -514,62 +514,50 @@
           </tr>
           <tr>
             <td>
-              <div class="p-title"><span class="idx">03</span><span class="dot">·</span><a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></div>
-              <p class="p-desc" data-zh="「说话就能编译」：入口是一段需求描述，产物是能跑、自带测试的程序。" data-en="Compile by talking: the input is a natural-language spec, the output is a runnable, self-tested program.">「说话就能编译」：入口是一段需求描述，产物是能跑、自带测试的程序。</p>
-              <div class="badges"><span class="badge lang l-rust"><span class="dot"></span>Rust</span><span class="badge cat" data-zh="AI 语言" data-en="AI Language">AI 语言</span><span class="badge lic">MIT</span></div>
-            </td>
-            <td>
-              <div class="p-title"><span class="idx">04</span><span class="dot">·</span><a href="https://github.com/rabbitc999/Haresay">Haresay</a></div>
-              <p class="p-desc" data-zh="让 AI 把 Lepus 程序翻译成 Rust / Python，再请真正的 Lepus 编译器当裁判验货。" data-en="Uses AI to translate Lepus programs into Rust / Python, then lets the real Lepus compiler judge the result.">让 AI 把 Lepus 程序翻译成 Rust / Python，再请真正的 Lepus 编译器当裁判验货。</p>
-              <div class="badges"><span class="badge lang l-rust"><span class="dot"></span>Rust</span><span class="badge cat" data-zh="翻译器" data-en="Translator">翻译器</span><span class="badge lic">MIT</span></div>
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <div class="p-title"><span class="idx">05</span><span class="dot">·</span><a href="https://github.com/rabbitc999/Paraphrase">Paraphrase</a></div>
-              <p class="p-desc" data-zh="Python → Python 的 AI 编译器：自己不懂语义，只把信息交给 AI 重写，再由解释器验货。" data-en="A Python-to-Python AI compiler that rewrites source via AI and uses the interpreter as the referee.">Python → Python 的 AI 编译器：自己不懂语义，只把信息交给 AI 重写，再由解释器验货。</p>
-              <div class="badges"><span class="badge lang l-rust"><span class="dot"></span>Rust</span><span class="badge cat" data-zh="AI 编译器" data-en="AI Compiler">AI 编译器</span></div>
-            </td>
-            <td>
-              <div class="p-title"><span class="idx">06</span><span class="dot">·</span><a href="https://github.com/rabbitc999/LUA-HAL">LUA-HAL</a></div>
-              <p class="p-desc" data-zh="基于 Lua 5.5.1 的纯 C99 解释器与字节码编译器，显式状态返回，不用 setjmp / longjmp 与 C++ 异常。" data-en="A Lua 5.5.1 interpreter and bytecode compiler in pure C99, with explicit state returns — no setjmp/longjmp, no C++ exceptions.">基于 Lua 5.5.1 的纯 C99 解释器与字节码编译器，显式状态返回，不用 setjmp / longjmp 与 C++ 异常。</p>
-              <div class="badges"><span class="badge lang l-c"><span class="dot"></span>C</span><span class="badge cat" data-zh="解释器" data-en="Interpreter">解释器</span><span class="badge lic">MIT</span></div>
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <div class="p-title"><span class="idx">07</span><span class="dot">·</span><a href="https://github.com/rabbitc999/iPage-IMS">iPage-IMS</a></div>
-              <p class="p-desc" data-zh="注解即表结构、模型即页面：写一个模型类，自动得到建表、CRUD、权限、审计与前端页面。" data-en="Annotations are the schema, models are the pages: one model class yields DDL, CRUD, permissions, auditing and front-end pages.">注解即表结构、模型即页面：写一个模型类，自动得到建表、CRUD、权限、审计与前端页面。</p>
-              <div class="badges"><span class="badge lang l-java"><span class="dot"></span>Java</span><span class="badge cat" data-zh="注解驱动" data-en="Annotation-driven">注解驱动</span><span class="badge cat" data-zh="信息管理系统" data-en="IMS / CRUD">信息管理系统</span></div>
-            </td>
-            <td>
-              <div class="p-title"><span class="idx">08</span><span class="dot">·</span><a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></div>
-              <p class="p-desc" data-zh="在电脑上画任意城市的地铁线网，内置 16 城地图，可导入 MetroAndroid 的 JSON 互转。" data-en="Draw any city's metro network on desktop — 16 built-in cities, import/export compatible with MetroAndroid JSON.">在电脑上画任意城市的地铁线网，内置 16 城地图，可导入 MetroAndroid 的 JSON 互转。</p>
-              <div class="badges"><span class="badge lang l-ts"><span class="dot"></span>TypeScript</span><span class="badge cat" data-zh="交通" data-en="Transit">交通</span><span class="badge lic">MIT</span></div>
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <div class="p-title"><span class="idx">09</span><span class="dot">·</span><a href="https://github.com/rabbitc999/MetroView">MetroView</a></div>
+              <div class="p-title"><span class="idx">03</span><span class="dot">·</span><a href="https://github.com/rabbitc999/MetroView">MetroView</a></div>
               <p class="p-desc" data-zh="地铁线路浏览、多策略路径规划、站点打卡与通勤计算的 Android 应用。" data-en="An Android app for metro map browsing, multi-strategy route planning, station check-ins and commute stats.">地铁线路浏览、多策略路径规划、站点打卡与通勤计算的 Android 应用。</p>
               <div class="badges"><span class="badge lang l-java"><span class="dot"></span>Java</span><span class="badge cat" data-zh="Android" data-en="Android">Android</span><span class="badge lic">MIT</span></div>
             </td>
             <td>
-              <div class="p-title"><span class="idx">10</span><span class="dot">·</span><a href="https://github.com/rabbitc999/AiCompanion">AiCompanion</a></div>
-              <p class="p-desc" data-zh="本地优先的 AI 伴侣：自己捏角色、拉强度滑块、接任意 OpenAI 兼容接口聊天。" data-en="A local-first AI companion — craft your own character, tune trait sliders, chat via any OpenAI-compatible API.">本地优先的 AI 伴侣：自己捏角色、拉强度滑块、接任意 OpenAI 兼容接口聊天。</p>
-              <div class="badges"><span class="badge lang l-kotlin"><span class="dot"></span>Kotlin</span><span class="badge cat" data-zh="Android" data-en="Android">Android</span><span class="badge lic">MIT</span></div>
+              <div class="p-title"><span class="idx">04</span><span class="dot">·</span><a href="https://github.com/rabbitc999/Lepus">Lepus</a></div>
+              <p class="p-desc" data-zh="自创无 GC、无指针、无地址算术的静态类型编译型语言。" data-en="A self-made statically typed compiled language — no GC, no pointers, no address arithmetic.">自创无 GC、无指针、无地址算术的静态类型编译型语言。</p>
+              <div class="badges"><span class="badge lang l-cpp"><span class="dot"></span>C++</span><span class="badge cat" data-zh="编译器" data-en="Compiler">编译器</span><span class="badge lic">MIT</span></div>
             </td>
           </tr>
           <tr>
             <td>
-              <div class="p-title"><span class="idx">11</span><span class="dot">·</span><a href="https://github.com/rabbitc999/H7TOOL-MCP">H7TOOL-MCP</a></div>
+              <div class="p-title"><span class="idx">05</span><span class="dot">·</span><a href="https://github.com/rabbitc999/Haresay">Haresay</a></div>
+              <p class="p-desc" data-zh="让 AI 把 Lepus 程序翻译成 Rust / Python，再请真正的 Lepus 编译器当裁判验货。" data-en="Uses AI to translate Lepus programs into Rust / Python, then lets the real Lepus compiler judge the result.">让 AI 把 Lepus 程序翻译成 Rust / Python，再请真正的 Lepus 编译器当裁判验货。</p>
+              <div class="badges"><span class="badge lang l-rust"><span class="dot"></span>Rust</span><span class="badge cat" data-zh="翻译器" data-en="Translator">翻译器</span><span class="badge lic">MIT</span></div>
+            </td>
+            <td>
+              <div class="p-title"><span class="idx">06</span><span class="dot">·</span><a href="https://github.com/rabbitc999/SMART_ROS_ROBOT">SMART_ROS_ROBOT</a></div>
+              <p class="p-desc" data-zh="基于 STM32F407 与 RDK X5 的 ROS 机器人框架，下位机负责实时控制，上位机负责感知与规划。" data-en="A ROS robot framework built on STM32F407 and RDK X5, where the MCU handles real-time control and the onboard computer handles perception and planning.">基于 STM32F407 与 RDK X5 的 ROS 机器人框架，下位机负责实时控制，上位机负责感知与规划。</p>
+              <div class="badges"><span class="badge lang l-c"><span class="dot"></span>C</span><span class="badge cat" data-zh="机器人" data-en="Robotics">机器人</span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="p-title"><span class="idx">07</span><span class="dot">·</span><a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></div>
+              <p class="p-desc" data-zh="自然语言 CLI 编程工具，输入一段需求描述，就能得到能跑、自带测试的程序。" data-en="A natural-language CLI programming tool that turns a short spec into a runnable program with its own tests.">自然语言 CLI 编程工具，输入一段需求描述，就能得到能跑、自带测试的程序。</p>
+              <div class="badges"><span class="badge lang l-rust"><span class="dot"></span>Rust</span><span class="badge cat" data-zh="AI 语言" data-en="AI Language">AI 语言</span><span class="badge lic">MIT</span></div>
+            </td>
+            <td>
+              <div class="p-title"><span class="idx">08</span><span class="dot">·</span><a href="https://github.com/rabbitc999/H7TOOL-MCP">H7TOOL-MCP</a></div>
               <p class="p-desc" data-zh="用 MCP 把 H7-TOOL 调试器接进 AI 客户端，支持 STM32 识别、内存、UART、CAN 与 SEGGER RTT。" data-en="Bridges the H7-TOOL debugger to AI clients over MCP — STM32 identification, memory, UART, CAN and SEGGER RTT.">用 MCP 把 H7-TOOL 调试器接进 AI 客户端，支持 STM32 识别、内存、UART、CAN 与 SEGGER RTT。</p>
               <div class="badges"><span class="badge lang l-cpp"><span class="dot"></span>C++</span><span class="badge cat" data-zh="嵌入式" data-en="Embedded">嵌入式</span><span class="badge lic">GPL-3.0</span></div>
             </td>
+          </tr>
+          <tr>
             <td>
-              <div class="p-title"><span class="idx">12</span><span class="dot">·</span><a href="https://github.com/rabbitc999/STM32H7-SmartCar">STM32H7-SmartCar</a></div>
-              <p class="p-desc" data-zh="STM32H743 + 嘉立创 K230 双核异构智能小车：运动控制 + YOLO 边缘视觉。" data-en="A dual-core heterogeneous smart car — STM32H743 for motion control, K230 for edge YOLO vision.">STM32H743 + 嘉立创 K230 双核异构智能小车：运动控制 + YOLO 边缘视觉。</p>
-              <div class="badges"><span class="badge lang l-c"><span class="dot"></span>C</span><span class="badge cat" data-zh="嵌入式" data-en="Embedded">嵌入式</span><span class="badge lic">GPL-3.0</span></div>
+              <div class="p-title"><span class="idx">09</span><span class="dot">·</span><a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></div>
+              <p class="p-desc" data-zh="在电脑上画任意城市的地铁线网，内置 16 城地图，可导入 MetroAndroid 的 JSON 互转。" data-en="Draw any city's metro network on desktop — 16 built-in cities, import/export compatible with MetroAndroid JSON.">在电脑上画任意城市的地铁线网，内置 16 城地图，可导入 MetroAndroid 的 JSON 互转。</p>
+              <div class="badges"><span class="badge lang l-ts"><span class="dot"></span>TypeScript</span><span class="badge cat" data-zh="交通" data-en="Transit">交通</span><span class="badge lic">MIT</span></div>
+            </td>
+            <td>
+              <div class="p-title"><span class="idx">10</span><span class="dot">·</span><a href="https://github.com/rabbitc999/iPage-IMS">iPage-IMS</a></div>
+              <p class="p-desc" data-zh="低代码AI修改，可以写一个带有注解的模型类，自动得到建表、CRUD、权限、审计与前端页面，并支持内置 AI 助手。" data-en="A low-code, AI-editable system where one annotated model class yields DDL, CRUD, permissions, auditing and front-end pages, plus a built-in AI assistant.">低代码AI修改，可以写一个带有注解的模型类，自动得到建表、CRUD、权限、审计与前端页面，并支持内置 AI 助手。</p>
+              <div class="badges"><span class="badge lang l-java"><span class="dot"></span>Java</span><span class="badge cat" data-zh="注解驱动" data-en="Annotation-driven">注解驱动</span><span class="badge cat" data-zh="信息管理系统" data-en="IMS / CRUD">信息管理系统</span></div>
             </td>
           </tr>
         </tbody>
@@ -577,7 +565,7 @@
 
       <!-- ============ FOOTER ============ -->
       <div class="foot">
-        <div class="note" data-zh="以上为精选 12 个，全部 25 个开源项目（还有 iPage、JdAssistance、Chess、PDF2Word、BrainFuck 等）都在 GitHub 上。" data-en="12 selected here — all 25 open-source projects (plus iPage, JdAssistance, Chess, PDF2Word, BrainFuck and more) live on GitHub.">以上为精选 12 个，全部 25 个开源项目（还有 iPage、JdAssistance、Chess、PDF2Word、BrainFuck 等）都在 GitHub 上。</div>
+        <div class="note" data-zh="以上为精选 10 个，全部 25 个开源项目（还有 Paraphrase、LUA-HAL、STM32H7-SmartCar、EmbedAiChat、Chess 等）都在 GitHub 上。" data-en="10 selected here — all 25 open-source projects (plus Paraphrase, LUA-HAL, STM32H7-SmartCar, EmbedAiChat, Chess and more) live on GitHub.">以上为精选 10 个，全部 25 个开源项目（还有 Paraphrase、LUA-HAL、STM32H7-SmartCar、EmbedAiChat、Chess 等）都在 GitHub 上。</div>
         <a class="btn" href="https://github.com/rabbitc999" target="_blank" rel="noopener">
           <span data-zh="查看全部项目" data-en="View all projects">查看全部项目</span><span class="arrow">↗</span>
         </a>
