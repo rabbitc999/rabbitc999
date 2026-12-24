@@ -75,9 +75,9 @@
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <a href="https://github.com/rabbitc999/MetroEditor/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/MetroEditor?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="MetroEditor GitHub stars"></a> <img src="https://img.shields.io/github/license/rabbitc999/MetroEditor?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="MetroEditor license">
       </td>
       <td width="50%" valign="top">
-        <strong>10 · <a href="https://github.com/rabbitc999/iPage-IMS">iPage-IMS</a></strong><br>
-        A low-code, AI-editable system where one annotated model class yields DDL, CRUD, permissions, auditing and front-end pages, plus a built-in AI assistant.<br>
-        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/iPage-IMS/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/iPage-IMS?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="iPage-IMS GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <strong>10 · <a href="https://github.com/rabbitc999/imsRust">imsRust</a></strong><br>
+        A set of information management foundations that can be directly transformed into various business systems, coming with an example of full-process management for graduation theses.<br>
+        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/imsRust/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/imsRust?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="imsRust GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
   </tbody>

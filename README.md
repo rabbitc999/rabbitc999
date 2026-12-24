@@ -75,9 +75,9 @@
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <a href="https://github.com/rabbitc999/MetroEditor/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/MetroEditor?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="MetroEditor GitHub stars"></a> <img src="https://img.shields.io/github/license/rabbitc999/MetroEditor?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="MetroEditor license">
       </td>
       <td width="50%" valign="top">
-        <strong>10 · <a href="https://github.com/rabbitc999/iPage-IMS">iPage-IMS</a></strong><br>
-        低代码AI修改，可以写一个带有注解的模型类，自动得到建表、CRUD、权限、审计与前端页面，并支持内置 AI 助手。<br>
-        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/iPage-IMS/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/iPage-IMS?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="iPage-IMS GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <strong>10 · <a href="https://github.com/rabbitc999/imsRust">imsRust</a></strong><br>
+        一套可以直接改造成各类业务系统的信息管理底座，自带毕业论文全过程管理示例。共用一套服务端与数据库，既能分开访问，也能在同一个入口按身份登录。<br>
+        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <a href="https://github.com/rabbitc999/imsRust/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/imsRust?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="imsRust GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
   </tbody>
