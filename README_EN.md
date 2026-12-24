@@ -95,7 +95,6 @@
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-0B2239?style=flat-square&logo=kotlin&logoColor=A97BFF">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0B2239?style=flat-square&logo=typescript&logoColor=31C3FF">
   <img alt="Python" src="https://img.shields.io/badge/Python-0B2239?style=flat-square&logo=python&logoColor=53C7E8">
-  <img alt="MCP" src="https://img.shields.io/badge/MCP-0B2239?style=flat-square&logoColor=8FE7F2">
   <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-0B2239?style=flat-square&logo=latex&logoColor=3FD4E8">
 </p>
 
