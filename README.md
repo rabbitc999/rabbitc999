@@ -75,9 +75,9 @@
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <a href="https://github.com/rabbitc999/MetroEditor/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/MetroEditor?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="MetroEditor GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>10 · <a href="https://github.com/rabbitc999/imsRust">imsRust</a></strong><br>
+        <strong>10 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
         一套可以直接改造成各类业务系统的信息管理底座，自带毕业论文全过程管理示例。共用一套服务端与数据库，既能分开访问，也能在同一个入口按身份登录。<br>
-        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <a href="https://github.com/rabbitc999/imsRust/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/imsRust?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="imsRust GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <a href="https://github.com/rabbitc999/ImsRust/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/ImsRust?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="ImsRust GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
   </tbody>
