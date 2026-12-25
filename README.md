@@ -51,9 +51,9 @@
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <a href="https://github.com/rabbitc999/Haresay/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/Haresay?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="Haresay GitHub stars"></a> <img src="https://img.shields.io/github/license/rabbitc999/Haresay?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="Haresay license">
       </td>
       <td width="50%" valign="top">
-        <strong>06 · <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT">SMART_ROS_ROBOT</a></strong><br>
+        <strong>06 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
         基于 STM32F407 与 RDK X5 的 ROS 机器人框架，下位机负责实时控制，上位机负责感知与规划。<br>
-        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <a href="https://github.com/rabbitc999/SMART_ROS_ROBOT/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/SMART_ROS_ROBOT?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="SMART_ROS_ROBOT GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <a href="https://github.com/rabbitc999/STM32F4-SmartCar/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/STM32F4-SmartCar?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="STM32F4-SmartCar GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
@@ -63,9 +63,9 @@
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <a href="https://github.com/rabbitc999/VibeLang/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/VibeLang?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="VibeLang GitHub stars"></a> <img src="https://img.shields.io/github/license/rabbitc999/VibeLang?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="VibeLang license">
       </td>
       <td width="50%" valign="top">
-        <strong>08 · <a href="https://github.com/rabbitc999/H7TOOL-MCP">H7TOOL-MCP</a></strong><br>
+        <strong>08 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
         用 MCP 把 H7-TOOL 调试器接进 AI 客户端，支持 STM32 识别、内存、UART、CAN 与 SEGGER RTT。<br>
-        <img src="https://img.shields.io/badge/C%2B%2B-3B1E2E?style=flat&logo=cplusplus&logoColor=F34B7D" height="20" alt="C++"> <a href="https://github.com/rabbitc999/H7TOOL-MCP/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/H7TOOL-MCP?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="H7TOOL-MCP GitHub stars"></a> <img src="https://img.shields.io/github/license/rabbitc999/H7TOOL-MCP?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="H7TOOL-MCP license">
+        <img src="https://img.shields.io/badge/C%2B%2B-3B1E2E?style=flat&logo=cplusplus&logoColor=F34B7D" height="20" alt="C++"> <a href="https://github.com/rabbitc999/H7Tool-MCP/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/H7Tool-MCP?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="H7Tool-MCP GitHub stars"></a> <img src="https://img.shields.io/github/license/rabbitc999/H7Tool-MCP?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="H7Tool-MCP license">
       </td>
     </tr>
     <tr>
