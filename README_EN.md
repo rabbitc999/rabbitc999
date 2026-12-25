@@ -77,7 +77,7 @@
       <td width="50%" valign="top">
         <strong>10 · <a href="https://github.com/rabbitc999/imsRust">imsRust</a></strong><br>
         A set of information management foundations that can be directly transformed into various business systems, coming with an example of full-process management for graduation theses.<br>
-        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <a href="https://github.com/rabbitc999/imsRust/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/imsRust?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="imsRust GitHub stars"></a> <img src="https://img.shields.io/github/license/rabbitc999/imsRust?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="imsRust license">
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <a href="https://github.com/rabbitc999/imsRust/stargazers"><img src="https://img.shields.io/github/stars/rabbitc999/imsRust?style=flat&logo=github&label=Stars&labelColor=172133&color=20C7E8" height="20" alt="imsRust GitHub stars"></a> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
   </tbody>
