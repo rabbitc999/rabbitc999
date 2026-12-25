@@ -22,7 +22,7 @@
       </td>
       <td width="50%" valign="top">
         <strong>02 · <a href="https://github.com/rabbitc999/HareParse">HareParse</a></strong><br>
-        Give it a grammar file — it generates a lexer, parser, compilable project and an analysis report.<br>
+        Give it a grammar file and it generates a lexer, parser, compilable project and an analysis report.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/github/license/rabbitc999/HareParse?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="HareParse license">
       </td>
     </tr>
@@ -34,7 +34,7 @@
       </td>
       <td width="50%" valign="top">
         <strong>04 · <a href="https://github.com/rabbitc999/Lepus">Lepus</a></strong><br>
-        A self-made statically typed compiled language — no GC, no pointers, no address arithmetic.<br>
+        A self-made statically typed compiled language with no GC, no pointers and no address arithmetic.<br>
         <img src="https://img.shields.io/badge/C%2B%2B-3B1E2E?style=flat&logo=cplusplus&logoColor=F34B7D" height="20" alt="C++"> <img src="https://img.shields.io/github/license/rabbitc999/Lepus?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="Lepus license">
       </td>
     </tr>
@@ -58,19 +58,19 @@
       </td>
       <td width="50%" valign="top">
         <strong>08 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
-        Bridges the H7-TOOL debugger to AI clients over MCP — STM32 identification, memory, UART, CAN and SEGGER RTT.<br>
+        Bridges the H7-TOOL debugger to AI clients over MCP for STM32 identification, memory, UART, CAN and SEGGER RTT.<br>
         <img src="https://img.shields.io/badge/C%2B%2B-3B1E2E?style=flat&logo=cplusplus&logoColor=F34B7D" height="20" alt="C++"> <img src="https://img.shields.io/github/license/rabbitc999/H7Tool-MCP?style=flat&label=License&labelColor=172133&color=F4C35A" height="20" alt="H7Tool-MCP license">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <strong>09 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
-        Draw any city's metro network on desktop — 16 built-in cities, import/export compatible with MetroAndroid JSON.<br>
+        Draw any city's metro network on desktop with 16 built-in cities and MetroAndroid-compatible JSON import and export.<br>
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>10 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
-        A set of information management foundations that can be directly transformed into various business systems, coming with an example of full-process management for graduation theses.<br>
+        Adaptable information management base with a full-process thesis example, shared backend, and separate or unified role-based login.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>

@@ -19,13 +19,13 @@
    - 正例：`自然语言 CLI 编程工具，输入一段需求描述，就能得到能跑、自带测试的程序。`
 2. 英文版同样不要把描述写成 `Label: explanation` 或 `Label — explanation` 的标签解释结构，直接写成完整、自然的句子。
 3. 每个项目描述控制在一到两行，中文用全角标点，中英文与数字之间留空格（如 `Android AI 伴侣`、`RDK X5`）。
-4. 改了 `README.md` 的任何文案后，必须同步 `README_EN.md` 对应位置保持一致。
-5. 不编造数据：stars / license / followers 一律用 shields.io 动态徽章或仓库真实信息；没有 license 的仓库不加 license 徽章。
+4. 改了 `README.md` 的任何文案后，必须同步 `README_EN.md` 对应位置。
+5. 不编造数据：不放 stars / followers / 仓库数等虚荣指标徽章；license 用 shields.io 动态徽章或仓库真实信息，没有 license 的仓库不加 license 徽章。
 6. 以上限制针对段落与介绍类文字；项目符号条目（`- **功能**：说明`）不在此限。
 
 ## 3. 内容约定（当前状态）
 
-- 精选开源项目固定 10 个、双列 5 行，顺序为：01 AiCompanion、02 HareParse、03 MetroView、04 Lepus、05 Haresay、06 SMART_ROS_ROBOT、07 VibeLang、08 H7TOOL-MCP、09 MetroEditor、10 iPage-IMS。调顺序或增删项目以仓库主人指定为准，并同步文件。
+- 精选开源项目固定 10 个、双列 5 行，顺序为：01 AiCompanion、02 HareParse、03 MetroView、04 Lepus、05 Haresay、06 STM32F4-SmartCar、07 VibeLang、08 H7Tool-MCP、09 MetroEditor、10 ImsRust。调顺序或增删项目以仓库主人指定为准，并同步文件。
 - 当前方向：**嵌入式与 AI 工具链** · 编译器与语言设计 · Android 与交通应用。「嵌入式与 AI 工具链」必须排第一。
 - 技术栈徽章不要绑定具体芯片型号（不写 `STM32`），方向定位要兼容后续更多方向；项目描述里提到的具体硬件（如 STM32F407）属于事实描述，不算方向绑定。
 - Banner 固定文案：标题 `小兔糖糖_OvO rabbitc999`，slogan `写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西`。
