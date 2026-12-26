@@ -2,98 +2,177 @@
      width="1200" height="280" viewBox="0 0 1200 280"
      role="img" aria-labelledby="title desc">
   <title id="title">小兔糖糖_OvO rabbitc999</title>
-  <desc id="desc">小兔糖糖_OvO 的个人主页首屏：写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西。</desc>
+  <desc id="desc">小兔糖糖_OvO 的个人主页首屏：写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西。小兔和糖果雪人站在粉彩雪地里。</desc>
 
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06101E"/>
-      <stop offset="0.58" stop-color="#0A1A2F"/>
-      <stop offset="1" stop-color="#061522"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".55">
+      <stop offset="0" stop-color="#FFFBF5"/>
+      <stop offset=".38" stop-color="#F8FCFE"/>
+      <stop offset=".72" stop-color="#E9F5FB"/>
+      <stop offset="1" stop-color="#D5ECF8"/>
     </linearGradient>
-    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#1FB6FF"/>
-      <stop offset="1" stop-color="#2EE6C9"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    <radialGradient id="warmGlow" cx=".16" cy=".48" r=".46">
+      <stop offset="0" stop-color="#FFE4D1" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#FFE4D1" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#59C7EC" opacity=".15"/>
+    <radialGradient id="coolGlow" cx=".88" cy=".48" r=".32">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4386AE"/>
+      <stop offset="1" stop-color="#68B4D6"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F09A7B"/>
+      <stop offset="1" stop-color="#F6C37E"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-25%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#8A6A58" flood-opacity=".14"/>
+    </filter>
+    <filter id="mascotShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#6E98AE" flood-opacity=".2"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#8FC4DD" opacity=".22"/>
     </pattern>
   </defs>
 
-  <!-- Full-bleed background prevents light seams on GitHub dark mode. -->
+  <!-- Full-bleed pastel winter backdrop -->
   <rect width="1200" height="280" fill="url(#bg)"/>
   <rect width="1200" height="280" fill="url(#dots)"/>
-  <ellipse cx="988" cy="138" rx="290" ry="215" fill="url(#glow)"/>
+  <rect width="1200" height="280" fill="url(#warmGlow)"/>
+  <rect width="1200" height="280" fill="url(#coolGlow)"/>
 
-  <g fill="none" stroke="#1FB6FF" stroke-width="2" opacity=".24">
-    <path d="M682 54h118v38h88V66h205v43h84"/>
-    <path d="M645 224h142v-44h104v29h126v-56h160"/>
-    <path d="M734 130h96v30h99v-49h151"/>
+  <!-- Soft halo behind the mascots -->
+  <ellipse cx="1062" cy="145" rx="134" ry="126" fill="#FFF9F0" opacity=".62"/>
+  <ellipse cx="1062" cy="145" rx="134" ry="126" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" opacity=".9"/>
+
+  <!-- Tiny snow dots, bubbles and candy sprinkles -->
+  <g fill="#FFFFFF">
+    <circle cx="691" cy="43" r="5"/>
+    <circle cx="738" cy="112" r="3"/>
+    <circle cx="874" cy="86" r="5"/>
+    <circle cx="848" cy="178" r="3.5"/>
+    <circle cx="1157" cy="39" r="4"/>
+    <circle cx="1178" cy="192" r="4.5"/>
+    <circle cx="905" cy="36" r="2.5"/>
+    <circle cx="616" cy="63" r="2.5"/>
   </g>
-  <g fill="#F4C35A">
-    <rect x="796" y="88" width="8" height="8" rx="2"/>
-    <rect x="1013" y="205" width="8" height="8" rx="2"/>
+  <g fill="none" stroke="#9BC9DF" stroke-width="2" opacity=".85">
+    <circle cx="792" cy="72" r="6"/>
+    <circle cx="723" cy="86" r="3.5"/>
+    <circle cx="873" cy="127" r="5"/>
+    <circle cx="1180" cy="102" r="5.5"/>
+    <circle cx="912" cy="63" r="3"/>
   </g>
-  <g fill="#2EE6C9">
-    <circle cx="682" cy="54" r="5"/>
-    <circle cx="1177" cy="109" r="5"/>
-    <circle cx="645" cy="224" r="5"/>
+  <g fill="#F3B596">
+    <circle cx="704" cy="155" r="3"/>
+    <circle cx="836" cy="46" r="3.5"/>
+    <circle cx="1134" cy="24" r="3"/>
+    <circle cx="544" cy="66" r="2.4"/>
+  </g>
+  <g fill="#F3D07F">
+    <circle cx="760" cy="184" r="3.2"/>
+    <circle cx="893" cy="92" r="2.8"/>
+    <circle cx="635" cy="27" r="2.5"/>
   </g>
 
-  <g transform="translate(58 34)">
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-       font-size="13" font-weight="700" letter-spacing="1.4">
-      <rect width="356" height="30" rx="15" fill="#0E2B43" stroke="#245A78"/>
-      <text x="16" y="20" fill="#7FE7FF">INDIE DEV · COMPILER · EMBEDDED · AI</text>
+  <!-- Hand-drawn snowflakes -->
+  <g fill="none" stroke="#8DBFD8" stroke-width="2.2" stroke-linecap="round" opacity=".78">
+    <g transform="translate(742 40)">
+      <path d="M0 -9V9M-8 -4.5L8 4.5M-8 4.5L8 -4.5"/>
+      <circle cx="0" cy="0" r="2" fill="#FFFFFF" stroke="none"/>
     </g>
-
-    <text x="0" y="93"
-          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
-          font-size="58" font-weight="800" fill="#F5FAFF">小兔糖糖_OvO</text>
-    <text x="420" y="89"
-          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-          font-size="36" font-weight="750" letter-spacing="1" fill="url(#cyan)">rabbitc999</text>
-
-    <rect x="0" y="111" width="56" height="4" rx="2" fill="#F4C35A"/>
-    <text x="0" y="150"
-          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
-          font-size="27" font-weight="650" fill="#EAF5FF">写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西</text>
-    <text x="0" y="181"
-          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
-          font-size="18" fill="#91ABC0">Compilers, languages and embedded systems — built for the joy of making</text>
-
-    <g transform="translate(0 200)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-       font-size="15" font-weight="650">
-      <rect width="126" height="34" rx="10" fill="#0E263A" stroke="#28516D"/>
-      <circle cx="20" cy="17" r="4" fill="#2EE6C9"/>
-      <text x="34" y="22" fill="#CFE8F6">COMPILER</text>
-
-      <g transform="translate(136 0)">
-        <rect width="126" height="34" rx="10" fill="#0E263A" stroke="#28516D"/>
-        <circle cx="20" cy="17" r="4" fill="#1FB6FF"/>
-        <text x="34" y="22" fill="#CFE8F6">EMBEDDED</text>
-      </g>
-
-      <g transform="translate(272 0)">
-        <rect width="146" height="34" rx="10" fill="#0E263A" stroke="#28516D"/>
-        <circle cx="20" cy="17" r="4" fill="#F4C35A"/>
-        <text x="34" y="22" fill="#CFE8F6">AI TOOLING</text>
-      </g>
+    <g transform="translate(865 62)">
+      <path d="M0 -7V7M-6 -3.5L6 3.5M-6 3.5L6 -3.5"/>
+      <circle cx="0" cy="0" r="1.7" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g transform="translate(1186 148)">
+      <path d="M0 -8V8M-7 -4L7 4M-7 4L7 -4"/>
+      <circle cx="0" cy="0" r="1.8" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g transform="translate(710 196)" opacity=".6">
+      <path d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/>
     </g>
   </g>
 
-  <image x="940" y="10" width="204" height="280"
+  <!-- Snow hills along the bottom -->
+  <path d="M0 245 C82 226 156 238 232 250 C320 264 382 258 458 245 C548 230 602 238 676 249 C762 262 832 252 910 240 C1002 226 1088 228 1200 247 L1200 280 L0 280 Z"
+        fill="#FFFFFF" opacity=".68"/>
+  <path d="M0 263 C108 246 204 256 306 265 C418 274 500 254 606 256 C730 259 812 274 918 259 C1026 244 1114 246 1200 260 L1200 280 L0 280 Z"
+        fill="#F9FDFF" opacity=".96"/>
+  <path d="M0 263 C108 246 204 256 306 265 C418 274 500 254 606 256 C730 259 812 274 918 259 C1026 244 1114 246 1200 260"
+        fill="none" stroke="#B8DBEA" stroke-width="2" opacity=".8"/>
+  <g fill="none" stroke="#B5D9E9" stroke-width="2" stroke-linecap="round" opacity=".75">
+    <path d="M208 271c14-4 28-4 42 0"/>
+    <path d="M474 267c12-4 24-4 36 0"/>
+    <path d="M612 270c10-3 20-3 30 0"/>
+    <path d="M840 268c12-3 24-3 36 0"/>
+    <path d="M1012 272c10-3 20-3 30 0"/>
+  </g>
+
+  <!-- Decorative stitched line under the heading -->
+  <g transform="translate(52 24)">
+    <rect width="400" height="29" rx="14.5" fill="#FFFFFF" fill-opacity=".78" stroke="#A8D0E3" stroke-width="1.5"/>
+    <circle cx="16" cy="14.5" r="4" fill="#F2A88B"/>
+    <text x="28" y="19" font-family="Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" letter-spacing="1.25" fill="#5C829A">INDIE DEV · COMPILER · EMBEDDED · AI TOOLING</text>
+  </g>
+
+  <!-- Heading and identity -->
+  <text x="50" y="113"
+        font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif"
+        font-size="58" font-weight="800" letter-spacing=".5" fill="#593A2E">小兔糖糖<tspan fill="#E59A7C">_</tspan>OvO</text>
+  <text x="470" y="107"
+        font-family="'Trebuchet MS', 'Segoe UI', sans-serif"
+        font-size="34" font-weight="700" letter-spacing=".3" fill="url(#handle)">rabbitc999</text>
+
+  <g>
+    <rect x="52" y="127" width="62" height="5" rx="2.5" fill="url(#ribbon)"/>
+    <circle cx="126" cy="129.5" r="3.2" fill="#7ABAD8"/>
+    <circle cx="138" cy="129.5" r="2.2" fill="#F2C973"/>
+    <path d="M153 129.5H672" fill="none" stroke="#B9DBE9" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 9"/>
+  </g>
+
+  <!-- Slogan -->
+  <text x="52" y="168"
+        font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif"
+        font-size="26" font-weight="700" fill="#5C4337">写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西</text>
+  <text x="52" y="197"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="17" font-weight="500" fill="#7C6B61">Compilers, languages and embedded systems — built for the joy of making</text>
+
+  <!-- Capability chips -->
+  <g transform="translate(52 215)" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" letter-spacing=".4">
+    <g filter="url(#softShadow)">
+      <rect width="130" height="34" rx="11" fill="#FFFFFF" fill-opacity=".88" stroke="#B5D7E7" stroke-width="1.5"/>
+    </g>
+    <circle cx="17" cy="17" r="4" fill="#F09B7E"/>
+    <text x="29" y="21.5" fill="#60483D">COMPILER</text>
+
+    <g transform="translate(140 0)">
+      <g filter="url(#softShadow)">
+        <rect width="130" height="34" rx="11" fill="#FFFFFF" fill-opacity=".88" stroke="#B5D7E7" stroke-width="1.5"/>
+      </g>
+      <circle cx="17" cy="17" r="4" fill="#76B7D8"/>
+      <text x="29" y="21.5" fill="#60483D">EMBEDDED</text>
+    </g>
+
+    <g transform="translate(280 0)">
+      <g filter="url(#softShadow)">
+        <rect width="146" height="34" rx="11" fill="#FFFFFF" fill-opacity=".88" stroke="#B5D7E7" stroke-width="1.5"/>
+      </g>
+      <circle cx="17" cy="17" r="4" fill="#F0C469"/>
+      <text x="29" y="21.5" fill="#60483D">AI TOOLING</text>
+    </g>
+  </g>
+
+  <!-- Mascots -->
+  <ellipse cx="1062" cy="265" rx="105" ry="8" fill="#A9D0E2" opacity=".42"/>
+  <image x="925" y="8" width="267" height="272"
          href="hero-subject.png" xlink:href="hero-subject.png"
-         preserveAspectRatio="xMidYMid meet"/>
+         preserveAspectRatio="xMidYMax meet" filter="url(#mascotShadow)"/>
 
-  <g transform="translate(792 202)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <rect width="146" height="52" rx="12" fill="#081522" fill-opacity=".94" stroke="#2B5873"/>
-    <text x="16" y="21" font-size="13" font-weight="700" fill="#6DDCFA">CURRENT MODE</text>
-    <text x="16" y="41" font-size="17" font-weight="700" fill="#F3F8FC">BUILD → SHARE</text>
-  </g>
-
-  <rect x="1" y="1" width="1198" height="278" rx="18" fill="none" stroke="#23435A" stroke-width="2"/>
+  <!-- Soft paper frame -->
+  <rect x="1" y="1" width="1198" height="278" rx="18" fill="none" stroke="#B3D7E8" stroke-width="2"/>
 </svg>

@@ -6,7 +6,7 @@
 
 - 这是 GitHub 个人主页仓库（`rabbitc999/rabbitc999`），根目录 `README.md` 会显示在 GitHub 主页。
 - `README.md` 是中文真相源；`README_EN.md` 是结构一一对应的英文版。
-- `assets/readme/hero.png` 是预渲染好的主页 banner（1200×280）；`assets/readme/source/` 是素材源：`hero-layout.svg`（布局，文字可改）、`hero-subject.png`（透明底兔子角色）、`hero-subject-original.png`（抠图前原图）、`hero-prompt.txt`（抠图 prompt）。
+- `assets/readme/hero.png` 是预渲染好的主页 banner（1200×280）；`assets/readme/source/` 是素材源：`hero-layout.svg`（布局，文字可改）、`hero-subject.png`（透明底兔子与糖果雪人角色）、`hero-subject-original.png`（抠图前原图）、`hero-prompt.txt`（抠图 prompt）。
 - `assets/avatar.png` 是 GitHub 头像（640×640）。
 - `assets/readme/column-spacer.png` 是双列表格用的 1×1 占位图。
 

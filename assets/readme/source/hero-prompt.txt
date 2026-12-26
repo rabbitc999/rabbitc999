@@ -1,8 +1,8 @@
 Use case: background-extraction
-Asset type: transparent mascot cutout for a GitHub profile README hero
-Primary request: Remove the solid dark-navy background from the provided chibi rabbit mascot and return the character as a genuinely transparent-background PNG.
-Input image: hero-subject-original.png is the edit target and must be preserved exactly.
-Subject: the same white chibi rabbit in a dark navy tech jacket with cyan glowing trim, holding a glowing amber sugar cube, with big cyan eyes, pink blush cheeks and long upright ears.
-Composition/framing: keep the exact full-body pose, scale, proportions and complete silhouette; retain all ears, fur tufts, paws, candy cube, clothing details, shoes and the subtle glow around the cube if possible.
-Constraints: change only the background to transparency; preserve the character identity, pose, clothing, colors, facial expression, illustration style and clean outlines; no text; no added objects; no crop; no watermark.
-Avoid: repainting, smoothing, photorealism, halo fringes, dark-navy background remnants, altered anatomy, missing ears or feet.
+Asset type: transparent mascot cutout for a pastel winter GitHub profile README hero
+Primary request: Remove the pale icy-blue sky, snowflakes, snow ground, footprints and candy wrappers from the provided square crop, keeping only the two foreground characters as a genuinely transparent-background PNG.
+Input image: hero-subject-original.png is the edit target.
+Subject: the cream-white chibi rabbit on the right (long pink-lined ears, blue polka-dot scarf, rosy cheeks) and her candy snowman on the left (peach knit hat, peach-and-blue polka-dot scarf, candy-cane arm, two candy buttons), leaning closely together.
+Composition/framing: keep the full characters, complete ears, bodies, candy cane and hand-drawn outlines; crop to the pair with a small transparent margin.
+Constraints: change only the background to transparency; preserve the character identity, pose, proportions, pastel colors, soft crayon texture and cocoa-brown outline; no text; no added objects; no watermark.
+Avoid: repainting, smoothing, photorealism, halo fringes, leftover sky patches, snow chunks, footprints, candy wrappers, altered anatomy or missing ears.
