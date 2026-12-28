@@ -16,14 +16,14 @@
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <strong>01 · <a href="https://github.com/rabbitc999/Companion">Companion</a></strong><br>
-        A local-first Android AI companion where you craft your own character, tune trait sliders and chat via any OpenAI-compatible API.<br>
-        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <strong>01 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
+        A robot framework built on STM32F407, where the MCU handles real-time control.<br>
+        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>02 · <a href="https://github.com/rabbitc999/HareParse">HareParse</a></strong><br>
-        Give it a grammar file and it generates a lexer, parser, compilable project and an analysis report.<br>
-        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <strong>02 · <a href="https://github.com/rabbitc999/Companion">Companion</a></strong><br>
+        A local-first Android AI companion where you craft your own character, tune trait sliders and chat via any OpenAI-compatible API.<br>
+        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
@@ -33,45 +33,33 @@
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>04 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
+        <strong>04 · <a href="https://github.com/rabbitc999/HareParse">HareParse</a></strong><br>
+        Give it a grammar file and it generates a lexer, parser, compilable project and an analysis report.<br>
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>05 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
         An H7-TOOL debugger MCP server written in Rust, exposing target identification, memory reads and UART/CAN/I²C/SPI debugging over USB HID, with a bundled AI Skill and DSH / MCP plugins.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
-    </tr>
-    <tr>
       <td width="50%" valign="top">
-        <strong>05 · <a href="https://github.com/rabbitc999/Haresay">Haresay</a></strong><br>
-        Uses AI to translate Lepus programs into Rust / Python, then lets the real Lepus compiler judge the result.<br>
-        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
-      </td>
-      <td width="50%" valign="top">
-        <strong>06 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
-        A robot framework built on STM32F407, where the MCU handles real-time control.<br>
-        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <strong>07 · <a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></strong><br>
+        <strong>06 · <a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></strong><br>
         A natural-language CLI programming tool that turns a short spec into a runnable program with its own tests.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
-      <td width="50%" valign="top">
-        <strong>08 · <a href="https://github.com/rabbitc999/ImsJava">ImsJava</a></strong><br>
-        An adaptable information management base written in Java, with a full-process thesis example, shared backend and database, and separate endpoints or identity-based login from a single entry.<br>
-        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
-      </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <strong>09 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
-        Draw any city's metro network on desktop with 16 built-in cities and MetroPhone-compatible JSON import and export.<br>
-        <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
-      </td>
-      <td width="50%" valign="top">
-        <strong>10 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
+        <strong>07 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
         An adaptable information management base written in Rust, with a full-process thesis example, shared backend, and separate or unified role-based login.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+      <td width="50%" valign="top">
+        <strong>08 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
+        Draw any city's metro network on desktop with 16 built-in cities and MetroPhone-compatible JSON import and export.<br>
+        <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
   </tbody>
