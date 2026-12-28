@@ -33,9 +33,9 @@
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>04 · <a href="https://github.com/rabbitc999/Lepus">Lepus</a></strong><br>
-        A self-made statically typed compiled language with no GC, no pointers and no address arithmetic.<br>
-        <img src="https://img.shields.io/badge/C%2B%2B-3B1E2E?style=flat&logo=cplusplus&logoColor=F34B7D" height="20" alt="C++"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <strong>04 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
+        An H7-TOOL debugger MCP server written in Rust, exposing target identification, memory reads and UART/CAN/I²C/SPI debugging over USB HID, with a bundled AI Skill and DSH / MCP plugins.<br>
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>

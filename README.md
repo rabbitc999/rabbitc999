@@ -33,9 +33,9 @@
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>04 · <a href="https://github.com/rabbitc999/Lepus">Lepus</a></strong><br>
-        自创无 GC、无指针、无地址算术的静态类型编译型语言。<br>
-        <img src="https://img.shields.io/badge/C%2B%2B-3B1E2E?style=flat&logo=cplusplus&logoColor=F34B7D" height="20" alt="C++"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <strong>04 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
+        用 Rust 实现的 H7-TOOL 调试器 MCP 服务，通过 USB HID 提供目标识别、内存读取与 UART/CAN/I²C/SPI 调试，并附带 AI Skill 与 DSH / MCP 插件。<br>
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
