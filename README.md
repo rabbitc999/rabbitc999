@@ -82,7 +82,6 @@
 <p align="center"><strong>嵌入式与 AI 工具链</strong> · <strong>编译器与语言设计</strong> · <strong>Android 与交通应用</strong></p>
 
 <p align="center">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0B2239?style=flat-square&logo=cplusplus&logoColor=F34B7D">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-0B2239?style=flat-square&logo=rust&logoColor=DEA584">
   <img alt="C" src="https://img.shields.io/badge/C-0B2239?style=flat-square&logo=c&logoColor=A8B9CC">
   <img alt="Java" src="https://img.shields.io/badge/Java-0B2239?style=flat-square&logo=openjdk&logoColor=F89820">
