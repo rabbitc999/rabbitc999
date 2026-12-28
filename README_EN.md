@@ -1,0 +1,98 @@
+<p align="center">
+  <img src="./assets/readme/hero.png" width="100%" alt="小兔糖糖_OvO rabbitc999 profile banner about compilers, languages and embedded systems">
+</p>
+
+<p align="center">
+  <a href="./README.md">简体中文</a> · <strong>English</strong>
+</p>
+
+<p align="center">
+  A hobbyist developer who loves building compilers, interpreters and tiny tools from scratch, tinkering with embedded systems and Android, and turning random ideas into things that actually run.
+</p>
+
+<h2 align="center">🚀 Featured Open-Source Projects</h2>
+
+<table align="center" width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>01 · <a href="https://github.com/rabbitc999/Companion">Companion</a></strong><br>
+        A local-first Android AI companion where you craft your own character, tune trait sliders and chat via any OpenAI-compatible API.<br>
+        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+      <td width="50%" valign="top">
+        <strong>02 · <a href="https://github.com/rabbitc999/HareParse">HareParse</a></strong><br>
+        Give it a grammar file and it generates a lexer, parser, compilable project and an analysis report.<br>
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>03 · <a href="https://github.com/rabbitc999/MetroPhone">MetroPhone</a></strong><br>
+        An Android app with 18 built-in metro networks, supporting map browsing, multi-strategy route planning, station check-ins and a job assistant.<br>
+        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+      <td width="50%" valign="top">
+        <strong>04 · <a href="https://github.com/rabbitc999/Lepus">Lepus</a></strong><br>
+        A self-made statically typed compiled language with no GC, no pointers and no address arithmetic.<br>
+        <img src="https://img.shields.io/badge/C%2B%2B-3B1E2E?style=flat&logo=cplusplus&logoColor=F34B7D" height="20" alt="C++"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>05 · <a href="https://github.com/rabbitc999/Haresay">Haresay</a></strong><br>
+        Uses AI to translate Lepus programs into Rust / Python, then lets the real Lepus compiler judge the result.<br>
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+      <td width="50%" valign="top">
+        <strong>06 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
+        A ROS robot framework built on STM32F407 and RDK X5, where the MCU handles real-time control and the onboard computer handles perception and planning.<br>
+        <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>07 · <a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></strong><br>
+        A natural-language CLI programming tool that turns a short spec into a runnable program with its own tests.<br>
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+      <td width="50%" valign="top">
+        <strong>08 · <a href="https://github.com/rabbitc999/ImsJava">ImsJava</a></strong><br>
+        An adaptable information management base written in Java, with a full-process thesis example, shared backend and database, and separate endpoints or identity-based login from a single entry.<br>
+        <img src="https://img.shields.io/badge/Java-33240F?style=flat&logo=openjdk&logoColor=F89820" height="20" alt="Java"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>09 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
+        Draw any city's metro network on desktop with 16 built-in cities and MetroPhone-compatible JSON import and export.<br>
+        <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+      <td width="50%" valign="top">
+        <strong>10 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
+        An adaptable information management base written in Rust, with a full-process thesis example, shared backend, and separate or unified role-based login.<br>
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 align="center">🧭 Current Focus</h2>
+
+<p align="center"><strong>Embedded &amp; AI Tooling</strong> · <strong>Compilers &amp; Language Design</strong> · <strong>Android &amp; Transit Apps</strong></p>
+
+<p align="center">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0B2239?style=flat-square&logo=cplusplus&logoColor=F34B7D">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-0B2239?style=flat-square&logo=rust&logoColor=DEA584">
+  <img alt="C" src="https://img.shields.io/badge/C-0B2239?style=flat-square&logo=c&logoColor=A8B9CC">
+  <img alt="Java" src="https://img.shields.io/badge/Java-0B2239?style=flat-square&logo=openjdk&logoColor=F89820">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-0B2239?style=flat-square&logo=kotlin&logoColor=A97BFF">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0B2239?style=flat-square&logo=typescript&logoColor=31C3FF">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0B2239?style=flat-square&logo=python&logoColor=53C7E8">
+  <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-0B2239?style=flat-square&logo=latex&logoColor=3FD4E8">
+</p>
+
+<p align="center">
+  <strong>Write it. Run it. Break it. Learn it.</strong><br>
+  <sub>Build it, run it, take it apart, and build it again. Issues, discussions and ideas are always welcome in any repository.</sub>
+</p>
