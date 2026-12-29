@@ -17,7 +17,7 @@
     <tr>
       <td width="50%" valign="top">
         <strong>01 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
-        基于 STM32F407 与 RDK X5 的 ROS 机器人框架，下位机负责实时控制，上位机负责感知与规划。<br>
+        基于 STM32F407 智能小车框架，下位机负责实时控制，上位机负责感知与规划。<br>
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">

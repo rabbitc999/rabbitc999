@@ -17,7 +17,7 @@
     <tr>
       <td width="50%" valign="top">
         <strong>01 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
-        A robot framework built on STM32F407, where the MCU handles real-time control.<br>
+        A smart car framework built on STM32F407, where the MCU handles real-time control.<br>
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
