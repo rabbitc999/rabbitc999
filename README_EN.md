@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  A hobbyist developer who loves building compilers, interpreters and tiny tools from scratch, tinkering with embedded systems and Android, and turning random ideas into things that actually run.
+  A hobbyist developer who writes compilers and interpreters from scratch, tinkers with embedded systems and Android, and won't stop until the idea actually runs.
 </p>
 
 <h2 align="center">🚀 Featured Open-Source Projects</h2>
@@ -17,48 +17,48 @@
     <tr>
       <td width="50%" valign="top">
         <strong>01 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
-        A smart car framework built on STM32F407, where the MCU handles real-time control.<br>
+        Firmware and a custom BSP for the STM32F407 smart car, driving the chassis, arm and sensors directly.<br>
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>02 · <a href="https://github.com/rabbitc999/Companion">Companion</a></strong><br>
-        A local-first Android AI companion where you craft your own character, tune trait sliders and chat via any OpenAI-compatible API.<br>
+        An AI companion on Android. Make up a character, tune their personality, and keep the chats on your device.<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <strong>03 · <a href="https://github.com/rabbitc999/MetroPhone">MetroPhone</a></strong><br>
-        An Android app with 18 built-in metro networks, supporting map browsing, multi-strategy route planning, station check-ins and a job assistant.<br>
+        An Android app with 18 metro networks built in. Browse lines, find routes, check in at stations, and look for jobs.<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>04 · <a href="https://github.com/rabbitc999/HareParse">HareParse</a></strong><br>
-        Give it a grammar file and it generates a lexer, parser, compilable project and an analysis report.<br>
+        Write a grammar file and get a lexer, a parser, a compilable project and an analysis report.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <strong>05 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
-        An H7-TOOL debugger MCP server written in Rust, exposing target identification, memory reads and UART/CAN/I²C/SPI debugging over USB HID, with a bundled AI Skill and DSH / MCP plugins.<br>
+        An MCP server for the H7-TOOL debugger. Identify chips, read memory and debug common buses.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>06 · <a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></strong><br>
-        A natural-language CLI programming tool that turns a short spec into a runnable program with its own tests.<br>
+        Program in plain language. Describe what you want and get a runnable program with tests.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <strong>07 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
-        An adaptable information management base written in Rust, with a full-process thesis example, shared backend, and separate or unified role-based login.<br>
+        An adaptable information management base with a full thesis workflow example built in.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>08 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
-        Draw any city's metro network on desktop with 16 built-in cities and MetroPhone-compatible JSON import and export.<br>
+        Draw any city's metro network on desktop, with 16 built-in cities and MetroPhone compatibility.<br>
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>

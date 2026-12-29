@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  个人兴趣开发者，喜欢从零手搓编译器、解释器和小工具，也折腾嵌入式与 Android，把奇思妙想做成能跑起来的东西。
+  个人兴趣开发者，从零写编译器和解释器，也折腾嵌入式与 Android。想到什么就动手做出来，能跑起来才算完。
 </p>
 
 <h2 align="center">🚀 精选开源项目</h2>
@@ -17,48 +17,48 @@
     <tr>
       <td width="50%" valign="top">
         <strong>01 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
-        基于 STM32F407 智能小车框架，下位机负责实时控制，上位机负责感知与规划。<br>
+        STM32F407 智能小车的自研 BSP 固件，直接驱动底盘、机械臂和传感器。<br>
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>02 · <a href="https://github.com/rabbitc999/Companion">Companion</a></strong><br>
-        本地优先的 Android AI 伴侣，可以自己捏角色、拉强度滑块，接任意 OpenAI 兼容接口聊天。<br>
+        Android 上的 AI 伴侣，自己捏角色、调性格，聊天内容留在本地。<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <strong>03 · <a href="https://github.com/rabbitc999/MetroPhone">MetroPhone</a></strong><br>
-        内置 18 城线网的 Android 应用，支持地铁线路浏览、多策略路径规划、站点打卡与求职助手。<br>
+        内置 18 城地铁图的 Android 应用，能看线路、找路线、打卡站点，还带个求职助手。<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>04 · <a href="https://github.com/rabbitc999/HareParse">HareParse</a></strong><br>
-        写一份文法定义，生成词法器、解析器与可直接编译的工程，并附带分析报告。<br>
+        写一份文法定义，生成词法器、解析器和能直接编译的工程，再附一份分析报告。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <strong>05 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
-        用 Rust 实现的 H7-TOOL 调试器 MCP 服务，通过 USB HID 提供目标识别、内存读取与 UART/CAN/I²C/SPI 调试，并附带 AI Skill 与 DSH / MCP 插件。<br>
+        把 H7-TOOL 调试器接入 MCP，能识别芯片、读内存，还能做总线调试。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>06 · <a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></strong><br>
-        自然语言 CLI 编程工具，输入一段需求描述，就能得到能跑、自带测试的程序。<br>
+        用自然语言编程，说清想要什么，就得到一个能跑、带测试的程序。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <strong>07 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
-        使用 Rust 编写的可改造为各类业务系统的信息管理底座，自带毕业论文全过程管理示例，共用服务端与数据库，支持分端访问或同入口按身份登录。<br>
+        一套能改成各类业务系统的信息管理底座，附带毕业论文全过程管理示例。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
         <strong>08 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
-        在电脑上画任意城市的地铁线网，内置 16 城地图，可导入 MetroPhone 的 JSON 互转。<br>
+        在电脑上画任意城市的地铁线网，内置 16 城地图，还能和 MetroPhone 互通。<br>
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
