@@ -16,7 +16,7 @@
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <strong>01 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">STM32F4-SmartCar</a></strong><br>
+        <strong>01 · <a href="https://github.com/rabbitc999/STM32F4-SmartCar">智能小车（STM32F4-SmartCar）</a></strong><br>
         STM32F407 智能小车的自研 BSP 固件，直接驱动底盘、机械臂和传感器。<br>
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
@@ -33,31 +33,31 @@
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>04 · <a href="https://github.com/rabbitc999/HareParse">HareParse</a></strong><br>
+        <strong>04 · <a href="https://github.com/rabbitc999/HareParse">解析器生成器（HareParse）</a></strong><br>
         写一份文法定义，生成词法器、解析器和能直接编译的工程，再附一份分析报告。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <strong>05 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7Tool-MCP</a></strong><br>
+        <strong>05 · <a href="https://github.com/rabbitc999/H7Tool-MCP">H7TOOL的AI MCP工具（H7Tool-MCP）</a></strong><br>
         把 H7-TOOL 调试器接入 MCP，能识别芯片、读内存，还能做总线调试。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>06 · <a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></strong><br>
+        <strong>06 · <a href="https://github.com/rabbitc999/VibeLang">自然语言编程（VibeLang）</a></strong><br>
         用自然语言编程，说清想要什么，就得到一个能跑、带测试的程序。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <strong>07 · <a href="https://github.com/rabbitc999/ImsRust">ImsRust</a></strong><br>
+        <strong>07 · <a href="https://github.com/rabbitc999/ImsRust">信息管理系统（ImsRust）</a></strong><br>
         一套能改成各类业务系统的信息管理底座，附带毕业论文全过程管理示例。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>08 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
+        <strong>08 · <a href="https://github.com/rabbitc999/MetroEditor">线网编辑器（MetroEditor）</a></strong><br>
         在电脑上画任意城市的地铁线网，内置 16 城地图，还能和 MetroPhone 互通。<br>
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
