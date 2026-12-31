@@ -21,7 +21,7 @@
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>02 · <a href="https://github.com/rabbitc999/Companion">Companion</a></strong><br>
+        <strong>02 · <a href="https://github.com/rabbitc999/Hanbao">Hanbao</a></strong><br>
         An AI companion on Android. Make up a character, tune their personality, and keep the chats on your device.<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
