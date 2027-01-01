@@ -21,7 +21,7 @@
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>02 · <a href="https://github.com/rabbitc999/Hanbao">憨包（Hanbao）</a></strong><br>
+        <strong>02 · <a href="https://github.com/rabbitc999/HanbaoApp">憨包（HanbaoApp）</a></strong><br>
         Android 上的 AI 伴侣，自己捏角色、调性格，聊天内容留在本地。<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
@@ -45,8 +45,8 @@
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>06 · <a href="https://github.com/rabbitc999/VibeLang">自然语言编程（VibeLang）</a></strong><br>
-        用自然语言编程，说清想要什么，就得到一个能跑、带测试的程序。<br>
+        <strong>06 · <a href="https://github.com/rabbitc999/HanbaoCli">憨包 CLI 与服务器（HanbaoCli）</a></strong><br>
+        在电脑上运行的命令行 AI 伴侣与本地服务器，支持插件、QQ 机器人和手机局域网中转站。<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>

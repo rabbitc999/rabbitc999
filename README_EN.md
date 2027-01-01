@@ -21,7 +21,7 @@
         <img src="https://img.shields.io/badge/C-2A2F36?style=flat&logo=c&logoColor=A8B9CC" height="20" alt="C"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>02 · <a href="https://github.com/rabbitc999/Hanbao">Hanbao</a></strong><br>
+        <strong>02 · <a href="https://github.com/rabbitc999/HanbaoApp">HanbaoApp</a></strong><br>
         An AI companion on Android. Make up a character, tune their personality, and keep the chats on your device.<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
@@ -45,8 +45,8 @@
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
       <td width="50%" valign="top">
-        <strong>06 · <a href="https://github.com/rabbitc999/VibeLang">VibeLang</a></strong><br>
-        Program in plain language. Describe what you want and get a runnable program with tests.<br>
+        <strong>06 · <a href="https://github.com/rabbitc999/HanbaoCli">HanbaoCli</a></strong><br>
+        An AI companion CLI and local server for the desktop, with plugins, a QQ bot and a LAN relay for your phone.<br>
         <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>
