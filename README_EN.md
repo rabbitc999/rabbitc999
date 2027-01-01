@@ -28,7 +28,7 @@
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <strong>03 · <a href="https://github.com/rabbitc999/MetroPhone">MetroPhone</a></strong><br>
+        <strong>03 · <a href="https://github.com/rabbitc999/MetroApp">MetroApp</a></strong><br>
         An Android app with 18 metro networks built in. Browse lines, find routes, check in at stations, and look for jobs.<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
@@ -58,7 +58,7 @@
       </td>
       <td width="50%" valign="top">
         <strong>08 · <a href="https://github.com/rabbitc999/MetroEditor">MetroEditor</a></strong><br>
-        Draw any city's metro network on desktop, with 16 built-in cities and MetroPhone compatibility.<br>
+        Draw any city's metro network on desktop, with 16 built-in cities and MetroApp compatibility.<br>
         <img src="https://img.shields.io/badge/TypeScript-173A5E?style=flat&logo=typescript&logoColor=42BFFF" height="20" alt="TypeScript"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
     </tr>

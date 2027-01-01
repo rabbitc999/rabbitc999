@@ -26,7 +26,7 @@
 
 ## 3. 内容约定（当前状态）
 
-- 精选开源项目固定 8 个、双列 4 行，按语言分组排序（C、Kotlin、Rust、TypeScript），顺序是 01 STM32F4-SmartCar、02 憨包APP（HanbaoApp）、03 MetroPhone、04 HareParse、05 H7Tool-MCP、06 憨包工作台（HanbaoCli）、07 ImsRust、08 MetroEditor。调顺序或增删项目以仓库主人指定为准，并同步文件。
+- 精选开源项目固定 8 个、双列 4 行，按语言分组排序（C、Kotlin、Rust、TypeScript），顺序是 01 STM32F4-SmartCar、02 憨包APP（HanbaoApp）、03 MetroApp、04 HareParse、05 H7Tool-MCP、06 憨包工作台（HanbaoCli）、07 ImsRust、08 MetroEditor。调顺序或增删项目以仓库主人指定为准，并同步文件。
 - 当前方向：**嵌入式与 AI 工具链** · 编译器与语言设计 · Android 与交通应用。嵌入式与 AI 工具链必须排第一。
 - 技术栈徽章不要绑定具体芯片型号（不写 `STM32`），方向定位要兼容后续更多方向。项目描述里提到的具体硬件（如 STM32F407）属于事实描述，不算方向绑定。
 - Banner 固定文案是标题 `小兔糖糖_OvO rabbitc999` 和 slogan `写编译器、造语言、玩嵌入式，把脑洞做成能跑的东西`。
