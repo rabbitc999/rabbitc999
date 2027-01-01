@@ -28,7 +28,7 @@
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <strong>03 · <a href="https://github.com/rabbitc999/MetroApp">地铁线路查看（MetroApp）</a></strong><br>
+        <strong>03 · <a href="https://github.com/rabbitc999/MetroApp">地铁线路查看APP（MetroApp）</a></strong><br>
         内置 18 城地铁图的 Android 应用，能看线路、找路线、打卡站点，还带个求职助手。<br>
         <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
       </td>
