@@ -22,8 +22,8 @@
       </td>
       <td width="50%" valign="top">
         <strong>02 · <a href="https://github.com/rabbitc999/HanbaoApp">憨包APP（HanbaoApp）</a></strong><br>
-        Android 上的 AI 伴侣，自己捏角色、调性格，聊天内容留在本地。<br>
-        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        本地优先的 Android AI 伴侣，自己捏角色、调性格和关系，像发微信一样聊天，记录只留在手机里。<br>
+        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-LGPL--3.0-F4C35A?style=flat&labelColor=172133" height="20" alt="License LGPL-3.0">
       </td>
     </tr>
     <tr>
@@ -47,7 +47,7 @@
       <td width="50%" valign="top">
         <strong>06 · <a href="https://github.com/rabbitc999/HanbaoCli">憨包工作台（HanbaoCli）</a></strong><br>
         在电脑上运行的命令行 AI 伴侣与本地服务器，支持插件、QQ 机器人和手机局域网中转站。<br>
-        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-LGPL--3.0-F4C35A?style=flat&labelColor=172133" height="20" alt="License LGPL-3.0">
       </td>
     </tr>
     <tr>

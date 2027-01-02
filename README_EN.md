@@ -22,8 +22,8 @@
       </td>
       <td width="50%" valign="top">
         <strong>02 · <a href="https://github.com/rabbitc999/HanbaoApp">HanbaoApp</a></strong><br>
-        An AI companion on Android. Make up a character, tune their personality, and keep the chats on your device.<br>
-        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        A local-first AI companion for Android. Make up a character, tune their personality and relationship, and chat like in a messaging app, with everything kept on your device.<br>
+        <img src="https://img.shields.io/badge/Kotlin-2A1F4D?style=flat&logo=kotlin&logoColor=A97BFF" height="20" alt="Kotlin"> <img src="https://img.shields.io/badge/License-LGPL--3.0-F4C35A?style=flat&labelColor=172133" height="20" alt="License LGPL-3.0">
       </td>
     </tr>
     <tr>
@@ -47,7 +47,7 @@
       <td width="50%" valign="top">
         <strong>06 · <a href="https://github.com/rabbitc999/HanbaoCli">HanbaoCli</a></strong><br>
         An AI companion CLI and local server for the desktop, with plugins, a QQ bot and a LAN relay for your phone.<br>
-        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-MIT-F4C35A?style=flat&labelColor=172133" height="20" alt="License MIT">
+        <img src="https://img.shields.io/badge/Rust-3B2416?style=flat&logo=rust&logoColor=DEA584" height="20" alt="Rust"> <img src="https://img.shields.io/badge/License-LGPL--3.0-F4C35A?style=flat&labelColor=172133" height="20" alt="License LGPL-3.0">
       </td>
     </tr>
     <tr>
